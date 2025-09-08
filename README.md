@@ -18,29 +18,6 @@ Features task creation, editing, filtering, search, and status management.
 
 ---
 
-## 📂 Project Structure
-```
-
-todo/
-├── backend/         # Express + MongoDB backend
-│   ├── server.js
-│   ├── routes/
-│   ├── models/
-│   ├── controllers/
-│   ├── .env         # environment variables (ignored)
-│   └── .env.example # sample env file
-├── frontend/        # React (Vite) frontend
-│   ├── src/
-│   ├── public/
-│   └── vite.config.js
-├── .gitignore
-├── package.json     # root scripts
-└── README.md
-
-````
-
----
-
 ## ⚙️ Installation
 
 ### 1️⃣ Clone the repository
